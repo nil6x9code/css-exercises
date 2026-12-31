@@ -11,3 +11,9 @@
 .adjust-font-size {
     font-size: 24px;
 }
+
+#forth-element {
+    background-color: #80ff80;
+    font-size: 24px;
+    font-weight: bold;
+}
